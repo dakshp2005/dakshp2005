@@ -116,14 +116,6 @@ Agency teams were drowning in repetitive admin. This system handles it automatic
 
 ---
 
-## 🏅 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dakshp2005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
-</p>
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -133,10 +125,6 @@ Agency teams were drowning in repetitive admin. This system handles it automatic
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=dakshp2005&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dakshp2005&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ---
