@@ -1,92 +1,107 @@
 <h1 align="center">Hey there, I'm Daksh Patel 👋</h1>
 
 <p align="center">
-  <b>Computer Engineer · Full Stack Developer · ML Enthusiast · Automation Nerd</b><br/>
+  <a href="https://github.com/dakshp2005">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Computer+Engineer;ML+Enthusiast;Automation+Nerd;Co-Founder+%40+Colrnx" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
   <i>Building things that save time, personalise learning, and make data tell stories.</i>
 </p>
 
 <p align="center">
   <a href="mailto:dakshp6651@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://linkedin.com/in/dakshp2005"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/dakshp2005"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://colrnx.com"><img src="https://img.shields.io/badge/Colrnx-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=dakshp2005&style=for-the-badge&color=7aa2f7&label=PROFILE+VIEWS"/>
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-I'm a **B.Tech Computer Science** student at **GLS University** (2023 – Present | CGPA: 8.1), passionate about writing code that actually solves real problems.
+```js
+const daksh = {
+  education: "B.Tech Computer Science @ GLS University (2023 – Present)",
+  cgpa: 8.1,
+  currentlyBuilding: "Colrnx — adaptive AI-powered learning platform",
+  focus: ["Workflow Automation", "Full Stack Dev", "Machine Learning", "Data Engineering"],
+  motto: "Automate the boring. Build the meaningful.",
+};
+```
 
-My sweet spots are:
-- 🔧 **Workflow Automation** — turning repetitive manual tasks into hands-free pipelines
-- 🌐 **Full Stack Development** — React.js + Node.js powered web applications
-- 🤖 **Machine Learning** — regression models, recommender systems, and adaptive algorithms
-- 📊 **Data Engineering** — making raw data clean, meaningful, and visual
-
-When I'm not coding, I'm co-building an EdTech startup called **Colrnx** to personalise how people learn online.
+- 🔧 **Workflow Automation**: turning repetitive manual tasks into hands-free pipelines
+- 🌐 **Full Stack Development**: React.js + Node.js web applications
+- 🤖 **Machine Learning**: regression models, recommender systems, adaptive algorithms
+- 📊 **Data Engineering**: making raw data clean, meaningful, and visual
 
 ---
 
-## 🚀 Projects
+## 🏆 Highlights
+
+| | Achievement |
+|---|---|
+| 🚀 | **Co-Founded Colrnx**, an AI-powered EdTech startup, and lead the project |
+| ⚡ | **Cut manual workload by 40%** (~15 hrs/week saved) with agency automation |
+| 🎓 | **8.1 CGPA** in B.Tech Computer Science, GLS University |
+| 📜 | **4 certifications** in AI, Machine Learning, Recommender Systems & Java |
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Colrnx
+**AI-Powered EdTech Platform**
+*Jun 2025 – Present · Co-Founder & Project Lead*
+
+Online learners follow the same rigid curriculum regardless of pace. Colrnx adapts in real time:
+
+1. Learner completes a topic or quiz
+2. Adaptive algorithm scores performance live
+3. Learning path reshapes: harder if you're flying, slower if you're struggling
+4. Learners build a **verifiable portfolio** for employers
+
+`React.js` `Node.js` `Python` `Adaptive Algorithms`
+
+🔗 [colrnx.com](https://colrnx.com)
+
+</td>
+<td width="50%" valign="top">
 
 ### 🏢 Agency Workflow Automation
-> *August 2025 – Present*
+**Python Automation System**
+*Aug 2025 – Present*
 
-**The Problem:** Marketing and agency teams were drowning in repetitive admin work — sending cold emails manually, processing documents by hand, and scheduling follow-ups one by one.
+Agency teams were drowning in repetitive admin. This system handles it automatically:
 
-**What I Built:** A Python-powered automation system that handles all of it, automatically.
-
-| What it does | How |
+| Task | How |
 |---|---|
-| Cold email outreach at scale | Python + SMTP Lib |
-| Document summarisation | Pandas + Python scripting |
-| Email scheduling & follow-ups | Windows Task Scheduler |
+| Cold email outreach at scale | Python + smtplib |
+| Document summarisation | Pandas |
+| Scheduling & follow-ups | Task Scheduler |
 
-**The Result:** ⚡ **40% reduction in manual workload** — saving roughly **15 hours every week**.
+⚡ **40% less manual work, ~15 hrs saved weekly**
 
-**Tech Stack:** `Python` `SMTP Lib` `Pandas` `Task Scheduler`
+`Python` `smtplib` `Pandas` `Task Scheduler`
 
----
-
-### 🎓 Colrnx — AI-Powered EdTech Platform
-> *June 2025 – Present · [colrnx.com](https://colrnx.com) · Co-Founder & Project Lead*
-
-**The Problem:** Online learners follow the same rigid curriculum regardless of how fast or slow they learn — one size fits nobody.
-
-**What I Built:** An adaptive learning platform that watches how you perform in real time and adjusts your curriculum on the fly.
-
-**How it works:**
-1. Learner completes a topic or quiz
-2. The adaptive algorithm scores performance in real time
-3. The platform reshapes the learning path — harder if you're flying, slower if you're struggling
-4. Learners build a verifiable portfolio to show employers what they've actually mastered
-
-**Tech Stack:** `React.js` `Node.js` `Python` `Adaptive Learning Algorithms`
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Tech Stack
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,java,cpp,mysql,react,nodejs,html,css,aws,docker,git,github,vscode&perline=7" />
+</p>
 
-### Web Technologies
-![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-### Tools & Cloud
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-### Core Concepts
-`Data Structures & Algorithms` · `Object-Oriented Programming` · `DBMS` · `Machine Learning Pipelines`
+**Core Concepts:** `Data Structures & Algorithms` · `OOP` · `DBMS` · `Machine Learning Pipelines`
 
 ---
 
@@ -94,23 +109,39 @@ When I'm not coding, I'm co-building an EdTech startup called **Colrnx** to pers
 
 | Certificate | Issuer |
 |---|---|
-| Artificial Intelligence and Green Skills | Edunet |
-| Introduction to Machine Learning | NPTEL |
-| Recommender Systems | NPTEL |
-| Introduction to Java | Coursera |
+| 🌱 Artificial Intelligence and Green Skills | Edunet |
+| 🤖 Introduction to Machine Learning | NPTEL |
+| 🎯 Recommender Systems | NPTEL |
+| ☕ Introduction to Java | Coursera |
+
+---
+
+## 🏅 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=dakshp2005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
+</p>
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dakshp2005&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dakshp2005&layout=compact&theme=tokyonight&hide_border=true" width="40%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=dakshp2005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dakshp2005&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dakshp2005&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dakshp2005&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ---
 
 <p align="center">
   <i>"Automate the boring. Build the meaningful."</i><br/><br/>
-  💬 Open to collaborations, internships, and interesting conversations — feel free to reach out!
+  💬 Open to collaborations, internships, and interesting conversations. Feel free to reach out!
 </p>
